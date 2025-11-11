@@ -1,8 +1,9 @@
 import React, { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import { HelloWorld } from './components/helloWorld'
+import { HelloWorld } from './components/Seccion1/helloWorld'
 import { Counter } from './components/Seccion2/counter/Counter'
+import { Invoice } from './components/Seccion3/invoice'
 
 const obj:{name:string, age:number, color:string, title?:string} = {
   name:'mexico',
@@ -19,7 +20,8 @@ createRoot(rootEl).render(
   <React.StrictMode>
     <div className="flex items-center gap-4 w-full">
       {/* <HelloWorld obj={obj}/> */}
-      <Counter counterProps={objCounter}></Counter>
+      {/* <Counter counterProps={objCounter}></Counter> */}
+      <Invoice></Invoice>
     </div>
   </React.StrictMode>,
 );
